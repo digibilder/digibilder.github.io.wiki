@@ -1,0 +1,1 @@
+Dokumentation för kommunikation till kunder så att man kan lägg klippa och klistra
